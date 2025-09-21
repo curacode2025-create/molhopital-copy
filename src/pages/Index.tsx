@@ -1,12 +1,30 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import Header from "@/components/Header";
+import HeroSection from "@/components/HeroSection";
+import EyeCheckSection from "@/components/EyeCheckSection";
+import FindDoctorSection from "@/components/FindDoctorSection";
+import AboutSection from "@/components/AboutSection";
+import ChatBubble from "@/components/ChatBubble";
+import DisclaimerBanner from "@/components/DisclaimerBanner";
 
 const Index = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
-      </div>
+    <div className="min-h-screen bg-background">
+      {/* Fixed Header */}
+      <Header />
+      
+      {/* Main Content */}
+      <main>
+        <HeroSection />
+        <EyeCheckSection />
+        <FindDoctorSection />
+        <AboutSection />
+      </main>
+      
+      {/* Floating Chat Bubble */}
+      <ChatBubble />
+      
+      {/* Bottom Disclaimer Banner */}
+      <DisclaimerBanner />
     </div>
   );
 };
